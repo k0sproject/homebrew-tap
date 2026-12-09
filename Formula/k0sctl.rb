@@ -7,6 +7,11 @@ class K0sctl < Formula
   license "Apache-2.0"
   head "https://github.com/k0sproject/k0sctl.git", branch: "main"
 
+  livecheck do
+    url :stable
+    strategy :github_latest
+  end
+
   bottle do
     root_url "https://github.com/k0sproject/homebrew-tap/releases/download/k0sctl-0.34.0"
     sha256 cellar: :any_skip_relocation, arm64_tahoe:  "ae84184baf572fcc57daaf038f851b0fa893b3944131e85cd380ef89df941708"
