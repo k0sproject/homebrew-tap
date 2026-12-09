@@ -13,9 +13,9 @@ class K0sctl < Formula
   end
 
   bottle do
-    root_url "https://github.com/k0sproject/homebrew-tap/releases/download/k0sctl-0.34.0"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:  "ae84184baf572fcc57daaf038f851b0fa893b3944131e85cd380ef89df941708"
-    sha256 cellar: :any_skip_relocation, x86_64_linux: "0b635c7b02981610b9ddfce2e41a6853a3bcd716095f855b73b9c1f87c8cf1cd"
+    root_url "https://github.com/k0sproject/homebrew-tap/releases/download/k0sctl-0.35.0"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:  "19db5e58064d9cabf811a762f832e8c1e72bed332d1b079f89265c2c5b617b1b"
+    sha256 cellar: :any_skip_relocation, x86_64_linux: "713a07e15102a7dd928af4e4c8a668d9bfa8aa1579e6a6d1191bde04ac04ec72"
   end
 
   depends_on "go" => :build
