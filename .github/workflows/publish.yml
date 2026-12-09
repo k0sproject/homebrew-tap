@@ -71,5 +71,5 @@ jobs:
         run: |
           if [[ "$(gh pr view "$PULL_REQUEST" --repo "$GITHUB_REPOSITORY" --json isCrossRepository --jq .isCrossRepository)" == "false" ]]
           then
-            git push --delete origin "$(gh pr view "$PULL_REQUEST" --repo "$GITHUB_REPOSITORY" --json headRefName --jq .headRefName)"
+            git push --delete origin "refs/heads/$(gh pr view "$PULL_REQUEST" --repo "$GITHUB_REPOSITORY" --json headRefName --jq .headRefName)"
           fi
