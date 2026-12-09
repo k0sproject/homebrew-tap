@@ -7,6 +7,11 @@ class Bootloose < Formula
   license "Apache-2.0"
   head "https://github.com/k0sproject/bootloose.git", branch: "main"
 
+  livecheck do
+    url :stable
+    strategy :github_latest
+  end
+
   bottle do
     root_url "https://github.com/k0sproject/homebrew-tap/releases/download/bootloose-0.9.6"
     sha256 cellar: :any_skip_relocation, arm64_sequoia: "42fd11014e4fbddda79c44d587c16e2b5f92161f4de6de01c61fedfdbfd393aa"
